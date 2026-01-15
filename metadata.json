@@ -1,0 +1,9 @@
+
+{
+  "name": "Aura Experience",
+  "description": "Patient aftercare and progress tracking application for Aura Aligners by Pearl Dental.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

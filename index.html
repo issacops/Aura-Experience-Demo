@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aura Experience | High-End Aligner Care</title>
+    <link rel="icon" type="image/png" href="/src/assets/logo.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --aura-primary: #aca5d1;
+            --aura-bg: #faf9f6;
+            --aura-slate: #1a1a1a;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--aura-bg);
+            color: var(--aura-slate);
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Organic Mesh Background with Smooth Animation */
+        .aura-bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+            background:
+                radial-gradient(circle at 0% 0%, rgba(172, 165, 209, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 100% 0%, rgba(138, 131, 176, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.8) 0%, transparent 100%),
+                radial-gradient(circle at 100% 100%, rgba(172, 165, 209, 0.08) 0%, transparent 40%);
+            animation: meshFloat 20s ease-in-out infinite alternate;
+        }
+
+        @keyframes meshFloat {
+            0% {
+                transform: scale(1);
+            }
+
+            100% {
+                transform: scale(1.1) rotate(1deg);
+            }
+        }
+
+        /* Sophisticated Texture Layer */
+        .aura-texture {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1000;
+            opacity: 0.12;
+            mix-blend-mode: overlay;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+        }
+
+        /* Glassmorphism Refined */
+        .aura-glass {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow:
+                0 4px 24px -1px rgba(0, 0, 0, 0.02),
+                0 12px 48px -10px rgba(0, 0, 0, 0.04);
+        }
+
+        .aura-depth-1 {
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+        }
+
+        .aura-depth-2 {
+            box-shadow: 0 20px 60px -15px rgba(0, 0, 0, 0.08);
+        }
+
+        .editorial-caps {
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            font-weight: 800;
+            font-size: 0.65rem;
+        }
+
+        .mesh-aura {
+            background: linear-gradient(135deg, #aca5d1 0%, #8a83b0 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mesh-aura::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+            animation: rotate 15s linear infinite;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .premium-hover {
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .premium-hover:hover {
+            transform: translateY(-6px) scale(1.005);
+            box-shadow: 0 40px 80px -15px rgba(0, 0, 0, 0.1);
+        }
+
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        aura: {
+                            50: '#fbfbfc',
+                            100: '#f4f3f9',
+                            200: '#e8e6f2',
+                            300: '#d5d1e6',
+                            400: '#aca5d1',
+                            500: '#968dc2',
+                            600: '#8a83b0',
+                            700: '#6d6694',
+                            800: '#544f72',
+                            900: '#3e3a53',
+                            950: '#262433',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "@google/genai": "https://esm.sh/@google/genai@1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+
+<body>
+    <div class="aura-bg-canvas"></div>
+    <div class="aura-texture"></div>
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
